@@ -1,0 +1,19 @@
+Forward Design Changes Report
+-----------------------------
+
+Report File    : Z:\home\jonas\PCBs\JAMMA_board\SPI_video_board (PCB - Forward Design Changes Report).txt
+Report Written : Monday, April 06, 2015
+Project Path   : Z:\home\jonas\PCBs\JAMMA_board\SPI_video_board.prj
+Design Path    : Z:\home\jonas\PCBs\JAMMA_board\SPI_video_board.pcb
+Design Title   : 
+Created        : 2015-02-11 19:48:28
+Last Saved     : 2015-04-06 17:11:17
+Editing Time   : 4673 min
+Units          : thou (precision 2)
+
+Connected pin "D2-2" to net "N0409".
+Connected pin "D3-1" to net "N0409".
+Connected pin "C4-1" to net "N0409".
+
+
+End Of Report.
